@@ -15,14 +15,15 @@ In the figure, we start with filling arguments from the table below depending on
 
 ### Arguments
 Check the table below:
+- Note: Arguments are case sensitive, only write in CAPSLOCK mode on.
 
-| Argument  |  Function | Mandotry  |
-|---|---|---|
-| -i  | Enter Gene or protein name. Alternatively, you can enter your FASTA file name and location here |  **Yes**|
-|  -s |  Pass specie name or a list of species |  **Yes**|
-| -c  | Amount of Data collected  | **No** (Default 100)  |
-| -t  |  Thread count |  **No** (Default is full utilization) |
-|  -o |  Location and the name of your final output file  | **Yes**  |
-
+| Argument  |  Function |
+|---|---|
+| -G | Enter Gene or list of genes separated by a comma (,) |
+|  -S |  Pass specie name or a list of species |
+| -I  |  Target species for selection |
+| -T  |  Thread count (Default is full utilization)|
+|  -A |  Type of alignment tool (MAFFT, MUSCLE, ClustalO)  |
+|  -F |  The manual input if the user chooses to, must be in the format we provided above |
 
 ### Example for a test run

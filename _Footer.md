@@ -28,7 +28,7 @@ The flowchart below explains briefly how the program works:
 
 - Each package and tool within our program results in its own output.
 - CodeML spreadsheet output for each model.
-- PhylO score spreadsheet, and a picture (.png) of it.
+- wigscore spreadsheet, and a picture (.png) of it.
 - BEB spreadsheet
 - Alignment visualization 
 

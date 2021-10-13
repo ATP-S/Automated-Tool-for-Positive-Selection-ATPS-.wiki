@@ -5,7 +5,9 @@
 ### How it works?
 The flowchart below explains briefly how the program works:
 
-In the figure, we start with filling arguments from the table below depending on the preferred pipeline, the user chooses specie/s, gene/s, target specie/s, and the preferred MSA tool. The user could also state that they have a ready input file, in such case the fetch step will be skipped and it will start directly at MSA step.
+In the figure, we start with filling arguments from the table below depending on the preferred pipeline, the user chooses specie/s, gene/s, target specie/s, and the preferred MSA tool. The user could also state that they have a ready input file, in such case the fetch step will be skipped and it will start directly at the MSA step. 
+In the figure, you will also notice the word "Parallel" these are two Bio-python packages responsible for the calculation of MLD file and calculation of PhloP score consecutively and in parallel with the other steps in the diagram.
+
 - Note: Multiple sequence alignment (MSA) uses one of three most used software aligners (MAFFT, MUSCLE, ClustalO)
 
 

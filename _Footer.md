@@ -23,7 +23,9 @@ Check the table below:
 |  -S |  Pass specie name or a list of species |
 | -I  |  Target species for selection |
 | -T  |  Thread count (Default is full utilization)|
-|  -A |  Type of alignment tool (MAFFT, MUSCLE, ClustalO)  |
+|  -A |  Type of alignment tool (MAFFT = mf, MUSCLE = mu, ClustalO = cl)  |
 |  -F |  The manual input if the user chooses to, must be in the format we provided above |
+|  -N |  The output name for each run. Automatically each run is dropped inside the package folder |
 
 ### Example for a test run
+python3 runn.py -G APC,ATM,CDX2,FOXA2,NF1,NKX2–1,RB1,STK11,TP53 -S Homo_sapiens,Felis_catus,Pan_troglodytes,Equus_caballus,Canis_lupus,Mesocricetus_auratus,Rattus_norvegicus,Gorilla_gorilla,Sus_scrofa,Tupaia_chinensis,Cavia_porcellus,Heterocephalus_glaber,Bubalus_bubalis,Ovis_aries,Macaca_mulatta,Oryctolagus_cuniculus,Bos_taurus,Cricetulus_griseus,Macaca_fascicularis,Loxodonta_africana -I Homo_sapiens -A mu

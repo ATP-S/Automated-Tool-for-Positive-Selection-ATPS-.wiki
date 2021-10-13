@@ -1,5 +1,11 @@
 # Wiki content
 
+The flowchart below explains briefly how the program works:
+
+In the figure, we start with filling arguments from the table below depending on the preferred pipeline, the user chooses specie/s, gene/s, target specie/s, and the preferred MSA tool. The user could also state that they have a ready input file, in such case the fetch step will be skipped and it will start directly at MSA step.
+- Note: Multiple sequence alignment (MSA) uses one of three most used software aligners (MAFFT, MUSCLE, ClustalO)
+
+
 ### Input
 * File format and sources for manual input
   The expected file formats for manual inputs are currently limited to **.FASTA**.

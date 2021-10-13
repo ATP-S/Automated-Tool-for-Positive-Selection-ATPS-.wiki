@@ -2,7 +2,12 @@
 
 ### Who is it for?
 
+The package was designed with the sole aim of facilitating positive selection analysis on geneticists, whether the user has specific genes in mind that they would like to see if it's under positive selection, or they have a generated file that they want to use.
+
+Another goal that came along the way, was to combine all popular tools in a positive selection pipeline, efficiently under one functional code, saving time for users and organizing all the expected outputs in the evolutionary analysis pipeline under one folder. Users no longer need to manually insert output files from each independent tool, now they either let it automatically fetch and work, or give it the generated file of their choice and let the automation do the job.
+
 ### How it works?
+
 The flowchart below explains briefly how the program works:
 ![Image for flowchart](https://github.com/APS-P/APSP/blob/main/images/Flowchart.jpg)
 
@@ -14,15 +19,21 @@ The flowchart below explains briefly how the program works:
 
 - Note: Multiple sequence alignment (MSA) uses one of three most used software aligners (MAFFT, MUSCLE, ClustalO)
 
-
 ### Input
+
 * To input your own **.FASTA** file manually, you need it in a specific format to work, we will provide you with it in this >link<.
 * If you prefer to conduct your research using a fetched input, then the program will fetch the most accurate, highest-scoring, and longest(Not spliced) isoform of your gene.
 
-### Output
+### Output (Per gene)
 
+- Each package and tool within our program results in its own output.
+- CodeML spreadsheet output for each model.
+- PhylO score spreadsheet, and a picture (.png) of it.
+- BEB spreadsheet
+- Alignment visualization 
 
 ### Arguments
+
 Check the table below:
 - Note: Arguments are case sensitive, only write in CAPSLOCK mode.
 

@@ -9,7 +9,7 @@ Another goal that came along the way, was to combine all popular tools in a posi
 ### How it works?
 
 The flowchart below explains briefly how the program works:
-![Image for flowchart](https://github.com/APS-P/APSP/blob/main/images/Flowchart.jpg)
+![Image for flowchart](https://github.com/APS-P/APSP/blob/main/images/work_flow.jpeg)
 
 - In the figure, we start with filling arguments from the table below depending on the preferred pipeline, the user chooses specie/s, gene/s, target specie/s, and the preferred MSA tool. The user could also state that they have a ready input file, in such case the fetch step will be skipped and it will start directly at the MSA step. 
 
@@ -30,7 +30,6 @@ The flowchart below explains briefly how the program works:
 - CodeML spreadsheet output for each model.
 - wigscore spreadsheet, and a picture (.png) of it.
 - BEB spreadsheet
-- Alignment visualization 
 
 ### Arguments
 
@@ -44,9 +43,8 @@ Check the table below:
 | -I  |  Target species for selection |
 | -T  |  Thread count (Default is full utilization)|
 |  -A |  Type of alignment tool (MAFFT = mf, MUSCLE = mu, ClustalO = cl)  |
-|  -F |  The manual input if the user chooses to, must be in the format we provided above |
-|  -N |  The output name for each run. Automatically each run is dropped inside the package folder |
+|  -IF |  The manual input if the user chooses to, must be in the format we provided above |
 
 ### Example for a test run
 
-python3 runn.py -G APC,ATM,CDX2,FOXA2,NF1,NKX2–1,RB1,STK11,TP53 -S Homo_sapiens,Felis_catus,Pan_troglodytes,Equus_caballus,Canis_lupus,Mesocricetus_auratus,Rattus_norvegicus,Gorilla_gorilla,Sus_scrofa,Tupaia_chinensis,Cavia_porcellus,Heterocephalus_glaber,Bubalus_bubalis,Ovis_aries,Macaca_mulatta,Oryctolagus_cuniculus,Bos_taurus,Cricetulus_griseus,Macaca_fascicularis,Loxodonta_africana -I Homo_sapiens -A mu
+python3 ATPS.py -G TP53,ATM,CDX2,FOXA2,NF1,NKX2–1,RB1,STK11,APC -S Homo_sapiens,Felis_catus,Pan_troglodytes,Equus_caballus,Canis_lupus,Mesocricetus_auratus,Rattus_norvegicus,Gorilla_gorilla,Sus_scrofa,Tupaia_chinensis,Cavia_porcellus,Heterocephalus_glaber,Bubalus_bubalis,Ovis_aries,Macaca_mulatta,Oryctolagus_cuniculus,Bos_taurus,Cricetulus_griseus,Macaca_fascicularis,Loxodonta_africana -I Homo_sapiens -A mu
